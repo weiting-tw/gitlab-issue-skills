@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gitlab-issue-skills-marketplace",
+  "owner": {
+    "name": "weiting-tw"
+  },
+  "metadata": {
+    "description": "GitLab Issue management skills for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gitlab-issue-skills",
+      "source": ".",
+      "description": "AI-powered GitLab Issue management — create, split, analyze, organize issues and auto-generate Draft MRs",
+      "version": "1.0.0",
+      "author": {
+        "name": "weiting-tw"
+      },
+      "homepage": "https://github.com/weiting-tw/gitlab-issue-skills",
+      "repository": "https://github.com/weiting-tw/gitlab-issue-skills",
+      "license": "MIT",
+      "keywords": ["gitlab", "issue", "project-management", "automation"],
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "issue-config-v1",
+  "configVersion": "1.0",
+  "gitlab": {
+    "groupPath": "your-group",
+    "defaultProjectId": "123",
+    "defaultProjectPath": "your-group/your-project",
+    "projects": {
+      "main": { "projectId": "123", "projectPath": "your-group/your-project" },
+      "frontend": { "projectId": "456", "projectPath": "your-group/frontend" },
+      "backend": { "projectId": "789", "projectPath": "your-group/backend" }
+    }
+  },
+  "defaults": {
+    "labels": ["from-claude"],
+    "confidential": false,
+    "dryRun": true,
+    "batchLimit": 50
+  },
+  "templates": {
+    "bug": {
+      "labels": ["Bug"],
+      "titlePrefix": "[Bug]",
+      "descriptionTemplate": "# Bug Description\n\n## Steps to Reproduce\n1. \n2. \n\n## Expected Behavior\n\n## Actual Behavior\n\n## Environment\n- Browser: \n- OS: \n\n# Related Issues\n\n- \n"
+    },
+    "feature": {
+      "labels": ["Feature"],
+      "titlePrefix": "[Feature]",
+      "descriptionTemplate": "# Feature Description\n\n## Acceptance Criteria\n\n- [ ] \n\n# Related Issues\n\n- \n"
+    }
+  },
+  "split": {
+    "maxSubIssues": 8,
+    "inheritLabels": true,
+    "linkType": "relates_to"
+  },
+  "organize": {
+    "staleDays": 90,
+    "autoLabels": true
+  },
+  "analyze": {
+    "defaultDepth": "deep",
+    "maxFilesPerRepo": 10,
+    "maxMRsPerRepo": 10,
+    "maxDiffMRs": 5,
+    "maxFilesPerMR": 5,
+    "writeBackDefault": false,
+    "securityPolicy": {
+      "blockedPaths": [
+        ".gitlab-ci.yml",
+        "**/.env*",
+        "**/secrets/**",
+        "**/credentials/**",
+        "**/*.pfx",
+        "**/*.pem",
+        "**/*.key",
+        "**/docker-compose*.yml",
+        "**/Dockerfile*"
+      ],
+      "blockedProjects": [],
+      "allowedExtensions": [
+        ".cs", ".ts", ".tsx", ".js", ".jsx", ".vue",
+        ".json", ".md", ".yaml", ".yml",
+        ".html", ".css", ".scss",
+        ".sql", ".graphql", ".py", ".go", ".rs"
+      ]
+    },
+    "projectDomains": {
+      "frontend": ["frontend", "ui", "component", "react", "vue"],
+      "backend": ["api", "controller", "service", "backend"]
+    }
+  }
+}

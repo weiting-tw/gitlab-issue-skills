@@ -1,0 +1,14 @@
+{
+  "name": "gitlab-issue-skills",
+  "version": "1.0.0",
+  "description": "AI-powered GitLab Issue management skills for Claude Code. Create, split, analyze, organize issues and auto-generate Draft MRs.",
+  "author": {
+    "name": "weiting-tw",
+    "url": "https://github.com/weiting-tw"
+  },
+  "homepage": "https://github.com/weiting-tw/gitlab-issue-skills",
+  "repository": "https://github.com/weiting-tw/gitlab-issue-skills",
+  "license": "MIT",
+  "keywords": ["gitlab", "issue", "project-management", "automation", "merge-request"],
+  "skills": "./skills/"
+}
